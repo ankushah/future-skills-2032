@@ -18,3 +18,9 @@ Use **Print / PDF** on any page, or open **workbook.html** for a collected set o
 Use **Code → Download ZIP**, extract it, and open **index.html**. For paper, use the included [Future Skills Workbook PDF](Future%20Skills%20Workbook.pdf) or the print button in the HTML workbook.
 
 GitHub stores the source files; its code viewer does not serve this HTML as a running website. Open the extracted files in your browser instead.
+
+## Deploy with GitHub Pages
+
+The course is ready to serve directly as static HTML. No Redocly, npm, or build step is required. `.nojekyll` tells GitHub to serve the files as-is.
+
+When Pages is eligible and public publishing is intended, choose **Settings → Pages → Deploy from a branch → main → / (root)**. Later pushes to `main` update the site. Check the Pages deployment after a push. Public Pages hosting makes the course accessible on the internet even when a qualifying repository can remain private.
